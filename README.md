@@ -276,3 +276,11 @@ on-thi-sieu-toc/
 - Ngữ văn học kỳ 2 chỉ ôn đọc hiểu, tiếng Việt và viết. Mình chưa soạn từng văn bản trong sách.
 - Đáp án chưa ai rà.
 - Tổng cả app: **335 bài**.
+
+## 13. Học kỳ 2 lớp 7 (27/12/2026)
+- Soạn **51 bài** trong thư mục `data/lop7/hk2/` (Toán 10, KHTN 9, Lịch sử và Địa lí 15, GDCD 4, Ngữ văn 7, Tiếng Anh 6), theo SGK Kết nối tri thức và Global Success.
+- Phạm vi bám nguồn đề cương học kỳ 2 năm học 2025–2026 của hoatieu.vn và vietjack.com. Các trang này chỉ cho xem một phần, nên phạm vi chi tiết từng môn là suy ra từ mục lục sách (loigiaihay.com) và phần xem trước. Giáo viên nên đối chiếu với đề cương của trường.
+- Toán: Bài 20–37 (tỉ lệ thức, đại lượng tỉ lệ, đa thức, xác suất, quan hệ trong tam giác, hình khối). KHTN: nam châm và từ trường, trao đổi chất, quang hợp, hô hấp tế bào, sinh trưởng, sinh sản. Lịch sử: Bài 7–17 (trừ Bài 18). Địa lí: Nam Phi, châu Mỹ, Đại Dương, Nam Cực. GDCD: Bài 7–10. Tiếng Anh: Unit 7–12. Ngữ văn: tiếng Việt (thành ngữ, biện pháp tu từ, dấu chấm lửng, mạch lạc, liên kết, thuật ngữ, từ Hán Việt, cước chú) và ba dạng bài viết.
+- Cả 51 bài đều có link YouTube. Mình chưa xem nội dung video, chỉ kiểm tra link còn tồn tại và cho phép nhúng. Một số video chỉ khớp một phần bài (ví dụ Lịch sử Bài 7–8 dùng video Vương quốc Lào).
+- Nhiều số liệu và năm lấy theo kiến thức SGK mình nhớ, giáo viên nên đối chiếu. Đáp án chưa ai rà.
+- Tổng cả app: **386 bài**.
