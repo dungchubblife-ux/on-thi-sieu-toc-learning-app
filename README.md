@@ -293,3 +293,11 @@ on-thi-sieu-toc/
 - Ngữ văn học kỳ 2 chỉ gồm Tiếng Việt (trợ từ, thán từ, thành phần biệt lập, câu theo mục đích nói), đọc hiểu thơ tự do và các bài viết. Chưa soạn từng văn bản trong sách vì danh mục văn bản khác nhau giữa các nguồn.
 - Nhiều năm, số liệu lịch sử và địa lí lấy theo kiến thức SGK mình nhớ; Toán và KHTN tự soạn. Đáp án chưa ai rà.
 - Tổng cả app: **447 bài**.
+
+## 15. Học kỳ 2 lớp 9 (27/12/2026)
+- Soạn **52 bài** học kỳ 2 lớp 9 trong thư mục `data/lop9/hk2/`: Toán 10 (Bài 18–32: hàm số y = ax², phương trình bậc hai, Viète, tần số, xác suất, góc nội tiếp, tứ giác nội tiếp, hình trụ, nón, cầu), KHTN 14 (Vật lí 4: điện, điện từ, năng lượng; Hóa học 6: hợp chất hữu cơ đến polymer; Sinh học 4: di truyền liên kết, đột biến NST, công nghệ gene, tiến hóa), Lịch sử và Địa lí 13 (Lịch sử Bài 10–21, Địa lí các vùng và biển đảo), GDCD 5 (Bài 2, 3, 5, 7, 10), Ngữ văn 4, Tiếng Anh 6 (Unit 7–12).
+- Phạm vi theo mục lục SGK Kết nối tri thức và Global Success trên loigiaihay.com, cùng các trang đề cương học kỳ 2 của vietjack.com và hoatieu.vn (chỉ xem được một phần). Phạm vi từng bài là suy ra, giáo viên nên đối chiếu với đề cương của trường.
+- Cả 52 bài đều có link YouTube, đã kiểm tra bằng oEmbed (còn tồn tại, cho phép nhúng). Mình chưa xem nội dung video; nhiều video chỉ khớp một phần bài (ví dụ Toán Bài 22–24 dùng video Bài 22, Hóa Bài 26–27 dùng video Bài 26, Tiếng Anh dùng video Getting Started của từng Unit, không phải phần ngữ pháp).
+- Ngữ văn chỉ gồm đặc điểm thể loại và kĩ năng: văn nghị luận “Đấu tranh cho một thế giới hòa bình”, đọc hiểu thơ, hai kiểu bài viết. Chưa soạn từng văn bản trong sách vì danh mục khác nhau giữa các nguồn.
+- Tên đơn vị hành chính trong phần Địa lí theo SGK (trước khi sáp nhập tỉnh), ví dụ Hoàng Sa thuộc Đà Nẵng, Trường Sa thuộc Khánh Hòa. Nhiều năm, số liệu lịch sử và địa lí lấy theo kiến thức SGK mình nhớ; Toán và KHTN tự soạn. Đáp án chưa ai rà.
+- Tổng cả app: **499 bài**.
