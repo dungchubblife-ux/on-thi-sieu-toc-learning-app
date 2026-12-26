@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Ôn Thi Siêu Tốc</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <a class="brand" href="#/home">🚀 <span>Ôn Thi Siêu Tốc</span></a>
+    <div id="topright"></div>
+  </header>
+
+  <main id="app"><p style="padding:2rem;text-align:center">Đang tải…</p></main>
+  <nav id="tabbar" hidden></nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="modal" hidden></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <noscript><p style="padding:2rem;text-align:center">Trình duyệt đang tắt JavaScript. Hãy bật JavaScript để dùng app.</p></noscript>
+
+  <!-- 1) Danh mục -->
+  <script src="data/catalog.js"></script>
+
+  <!-- 2) DỮ LIỆU BÀI HỌC. Muốn thêm môn / lớp / học kỳ: thêm 1 dòng <script> ở đây -->
+  <script src="data/lop7/hk1/toan.js"></script>
+  <script src="data/lop7/hk1/ngu-van.js"></script>
+  <script src="data/lop7/hk1/tieng-anh.js"></script>
+  <script src="data/lop7/hk1/khtn.js"></script>
+  <script src="data/lop7/hk1/lich-su-dia-li.js"></script>
+  <script src="data/lop7/hk1/gdcd.js"></script>
+  <script src="data/lop8/hk1/toan.js"></script>
+  <script src="data/lop8/hk1/ngu-van.js"></script>
+  <script src="data/lop8/hk1/tieng-anh.js"></script>
+  <script src="data/lop8/hk1/gdcd.js"></script>
+  <script src="data/lop8/hk1/khtn.js"></script>
+  <script src="data/lop8/hk1/lich-su-dia-li.js"></script>
+  <script src="data/lop6/hk1/de-cuong-gdcd.js"></script>
+  <script src="data/lop6/hk1/de-cuong-khtn-hoa.js"></script>
+  <script src="data/lop6/hk1/de-cuong-khtn-ly.js"></script>
+  <script src="data/lop6/hk1/de-cuong-khtn-sinh.js"></script>
+  <script src="data/lop6/hk1/de-cuong-lich-su-dia-li.js"></script>
+  <script src="data/lop6/hk1/de-cuong-ngu-van.js"></script>
+  <script src="data/lop6/hk1/de-cuong-tieng-anh.js"></script>
+  <script src="data/lop6/hk1/de-cuong-toan.js"></script>
+  <script src="data/lop9/hk1/de-cuong-gdcd.js"></script>
+  <script src="data/lop9/hk1/de-cuong-khtn-hoa.js"></script>
+  <script src="data/lop9/hk1/de-cuong-khtn-ly.js"></script>
+  <script src="data/lop9/hk1/de-cuong-khtn-sinh.js"></script>
+  <script src="data/lop9/hk1/de-cuong-lich-su-dia-li.js"></script>
+  <script src="data/lop9/hk1/de-cuong-ngu-van.js"></script>
+  <script src="data/lop9/hk1/de-cuong-tieng-anh.js"></script>
+  <script src="data/lop6/hk1/toan.js"></script>
+  <script src="data/lop6/hk1/khtn.js"></script>
+  <script src="data/lop6/hk1/lich-su-dia-li.js"></script>
+  <script src="data/lop6/hk1/gdcd.js"></script>
+  <script src="data/lop6/hk1/ngu-van.js"></script>
+  <script src="data/lop6/hk1/tieng-anh.js"></script>
+  <script src="data/lop9/hk1/toan.js"></script>
+  <script src="data/lop9/hk1/khtn.js"></script>
+  <script src="data/lop9/hk1/lich-su-dia-li.js"></script>
+  <script src="data/lop9/hk1/gdcd.js"></script>
+  <script src="data/lop9/hk1/ngu-van.js"></script>
+  <script src="data/lop9/hk1/tieng-anh.js"></script>
+  <script src="data/lop6/hk1/toan-2.js"></script>
+  <script src="data/lop6/hk1/khtn-2.js"></script>
+  <script src="data/lop6/hk1/lich-su-dia-li-2.js"></script>
+  <script src="data/lop6/hk1/gdcd-2.js"></script>
+  <script src="data/lop6/hk1/ngu-van-2.js"></script>
+  <script src="data/lop6/hk1/tieng-anh-2.js"></script>
+  <script src="data/lop9/hk1/toan-2.js"></script>
+  <script src="data/lop9/hk1/khtn-2.js"></script>
+  <script src="data/lop9/hk1/lich-su-dia-li-2.js"></script>
+  <script src="data/lop9/hk1/gdcd-2.js"></script>
+  <script src="data/lop9/hk1/ngu-van-2.js"></script>
+  <script src="data/lop9/hk1/tieng-anh-2.js"></script>
+  <script src="data/lop6/hk1/lich-su-dia-li-3.js"></script>
+  <script src="data/lop9/hk1/lich-su-dia-li-3.js"></script>
+  <script src="data/lop6/hk2/toan.js"></script>
+  <script src="data/lop6/hk2/khtn.js"></script>
+  <script src="data/lop6/hk2/lich-su-dia-li.js"></script>
+  <script src="data/lop6/hk2/gdcd.js"></script>
+  <script src="data/lop6/hk2/ngu-van.js"></script>
+  <script src="data/lop6/hk2/tieng-anh.js"></script>
+  <script src="data/lop9/hk1/de-cuong-toan.js"></script>
+
+  <!-- 3) Chương trình -->
+  <script src="js/storage.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/parent.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
