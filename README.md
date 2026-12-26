@@ -284,3 +284,12 @@ on-thi-sieu-toc/
 - Cả 51 bài đều có link YouTube. Mình chưa xem nội dung video, chỉ kiểm tra link còn tồn tại và cho phép nhúng. Một số video chỉ khớp một phần bài (ví dụ Lịch sử Bài 7–8 dùng video Vương quốc Lào).
 - Nhiều số liệu và năm lấy theo kiến thức SGK mình nhớ, giáo viên nên đối chiếu. Đáp án chưa ai rà.
 - Tổng cả app: **386 bài**.
+
+## 14. Học kỳ 2 lớp 8 và hai bài bổ sung lớp 7 (26/12/2026)
+- Soạn **59 bài** học kỳ 2 lớp 8 trong thư mục `data/lop8/hk2/`: Toán 12 (Bài 21–37: phân thức, phương trình, hàm số bậc nhất, tam giác đồng dạng), KHTN 15 (Hóa Bài 9–12, Lí Bài 20–29, Sinh Bài 38–47), Lịch sử và Địa lí 15 (Lịch sử Bài 11–19, Địa lí Bài 7–12), GDCD 4 (Bài 7–10), Ngữ văn 7, Tiếng Anh 6 (Unit 7–12).
+- Bổ sung 2 bài lớp 7 học kỳ 2: Lịch sử Bài 18 (Chăm-pa và Nam Bộ) và KHTN Bài 34–35 (ứng dụng cảm ứng).
+- Phạm vi theo mục lục SGK Kết nối tri thức và Global Success trên loigiaihay.com, cùng các trang đề cương học kỳ 2 của vietjack.com và hoatieu.vn (chỉ xem được một phần). Phạm vi từng bài là suy ra, giáo viên nên đối chiếu với đề cương của trường.
+- Cả 61 bài đều có link YouTube, đã kiểm tra bằng oEmbed (còn tồn tại, cho phép nhúng). Mình chưa xem nội dung video; một số video chỉ khớp một phần bài (ví dụ KHTN Bài 45 chỉ có phần sinh quyển, Tiếng Anh dùng video bài Closer Look hoặc Getting Started của từng Unit).
+- Ngữ văn học kỳ 2 chỉ gồm Tiếng Việt (trợ từ, thán từ, thành phần biệt lập, câu theo mục đích nói), đọc hiểu thơ tự do và các bài viết. Chưa soạn từng văn bản trong sách vì danh mục văn bản khác nhau giữa các nguồn.
+- Nhiều năm, số liệu lịch sử và địa lí lấy theo kiến thức SGK mình nhớ; Toán và KHTN tự soạn. Đáp án chưa ai rà.
+- Tổng cả app: **447 bài**.
